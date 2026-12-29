@@ -9,6 +9,16 @@
       "projectName": "com.ecommerce-discovery-server",
       "args": "",
       "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "type": "java",
+      "name": "Spring Boot-ProductServiceApplication<com.ecommerce-product-service>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.ecommerce.product_service.ProductServiceApplication",
+      "projectName": "com.ecommerce-product-service",
+      "args": "",
+      "envFile": "${workspaceFolder}/product-service/.env"
     }
   ]
 }
